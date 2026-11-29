@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0039-combination-sum](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0040-combination-sum-ii) |
 | [0042-trapping-rain-water](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0051-n-queens) |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0051-n-queens) |
 | [0077-combinations](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0078-subsets) |
