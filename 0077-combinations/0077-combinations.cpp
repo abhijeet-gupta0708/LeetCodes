@@ -1,27 +1,29 @@
-void listt(int i, int n, int k, vector<int>&path,vector<vector<int>>&ans)
-{
-    while(path.size()==k)
-    {
-        ans.push_back(path);
-        return ;
-
-    }
-
-    for(int j=i;j<=n;j++)
-    {
-        path.push_back(j);
-        listt(j+1,n,k,path,ans);
-        path.pop_back();
-    }
-    return ;
-}
 class Solution {
 public:
+
+    void findlist( vector<vector<int>>&ans, vector<int>&temp,int n, int k,int start)
+    {
+        if(temp.size()==k)
+        {
+            ans.push_back(temp);
+        }
+
+        for(int i=start;i<=n;i++)
+        {
+            temp.push_back(i);
+            findlist(ans,temp,n,k,i+1);
+
+            temp.pop_back();
+        }
+    }
     vector<vector<int>> combine(int n, int k) {
 
         vector<vector<int>>ans;
-        vector<int>path;
-        (listt(1,n,k,path,ans));
-     return ans;   
+        vector<int>temp;
+
+        findlist(ans,temp,n,k,1);
+
+        return ans;
+        
     }
 };
