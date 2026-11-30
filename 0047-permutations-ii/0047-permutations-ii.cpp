@@ -1,5 +1,9 @@
 class Solution {
 public:
+/* This is one way of SOlving 
+
+
+
     unordered_map<int,int>mpp;
     void find( set<vector<int>>&ans,vector<int>& nums,vector<int>& temp)
     {
@@ -22,14 +26,35 @@ public:
             }
         }
     }
+
+    */
+
     vector<vector<int>> permuteUnique(vector<int>& nums) {
 
-        set<vector<int>>ans;
+      /*  set<vector<int>>ans;
         vector<int>temp;
 
         find(ans,nums,temp);
         vector<vector<int>>resultans(ans.begin(),ans.end());
         return resultans;
+
+        */
+
+        // Second Method
+
+        vector<vector<int>>ans;
+
+        sort(nums.begin(),nums.end());
+
+        // Using Stl Inbuilt function next_permutation
+
+        do
+        {
+            ans.push_back(nums);
+        }
+        while(next_permutation(nums.begin(),nums.end()));
+
+        return ans;
 
         
     }
