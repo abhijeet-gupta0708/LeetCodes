@@ -1,56 +1,86 @@
+// Our main idea is to find the if there exist a Queen in previous columns 
+
 class Solution {
 public:
-    bool issafe(vector<string>&board,vector<vector<string>>&ans,int n,int row,int j)
+    bool safe(int col,vector<string>&board,int row,int n)
     {
-        // Vertical checking
-        for(int i=0;i<row;i++)
+        int db=row;
+        int dc=col;
+
+        // Check kro Left upper diagonal pe
+
+        while(db>=0 && dc>=0)
         {
-            if(board[i][j]=='Q')
-            return false;
-        }
-       
-        // Left Diagonal 
-        for(int i=row-1,k=j-1 ;k>=0&& i>=0;i--,k--)
-        {
-            if(board[i][k]=='Q')
+            if(board[db][dc]=='Q')
             return false;
 
+            db--;
+            dc--;
         }
-        //RIght Diagonal
-        for(int i=row-1,k=j+1 ;k<n&& i>=0;i--,k++)
+        // Check all previos rows 
+
+        dc=col;
+        db=row;
+        while(dc--)
         {
-            if(board[i][k]=='Q')
+            if(board[db][dc]=='Q')
+            return false;
+        }
+
+        // checking left  side diagonal
+            dc=col;
+        while(db<n && dc>=0)
+        {
+            if(board[db][dc]=='Q')
             return false;
 
+            db++;
+            dc--;
         }
+
         return true;
+
     }
-    void print(vector<string>&board,vector<vector<string>>&ans,int n,int row)
+    void solve(int col,vector<vector<string>>&ans, vector<string>&board,int n)
     {
-        if (row==n) 
+        if(col==n)
         {
             ans.push_back(board);
             return ;
         }
 
+        //Row Traversal 
         for(int i=0;i<n;i++)
         {
-            if(issafe(board,ans,n,row,i))
-            {
-                board[row][i]='Q';
-                print(board,ans,n,row+1);
-                board[row][i]='.';
 
-            }
+            if(safe(col,board,i,n))
+        {
+            board[i][col]='Q';
+
+            solve(col+1,ans,board,n);
+
+            board[i][col]='.';
         }
+
+        }
+
     }
     vector<vector<string>> solveNQueens(int n) {
 
         vector<vector<string>>ans;
-        vector<string>board(n,string(n,'.'));
+        vector<string>board(n);
+        string s(n,'.');
 
-        print(board,ans,n,0);
+
+        for(int i=0;i<n;i++)
+        board[i]=s;
+
+        solve(0,ans,board,n);
+
+        reverse(ans.begin(),ans.end());
+
         return ans;
+
 
         
     }
