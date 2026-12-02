@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0037-sudoku-solver](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0040-combination-sum-ii) |
 | [0042-trapping-rain-water](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0042-trapping-rain-water) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0046-permutations) |
@@ -156,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0013-roman-to-integer) |
+| [0037-sudoku-solver](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0037-sudoku-solver) |
 | [0049-group-anagrams](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0076-minimum-window-substring) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -269,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0037-sudoku-solver) |
 | [0059-spiral-matrix-ii](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0059-spiral-matrix-ii) |
 | [0074-search-a-2d-matrix](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0074-search-a-2d-matrix) |
 | [0085-maximal-rectangle](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0085-maximal-rectangle) |
@@ -465,6 +469,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Algorithm X
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0052-n-queens-ii) |
 ## Doubly-Linked List
@@ -566,4 +571,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0494-target-sum) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
