@@ -495,6 +495,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0110-balanced-binary-tree](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0110-balanced-binary-tree) |
+| [0112-path-sum](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0199-binary-tree-right-side-view) |
@@ -513,6 +514,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0098-validate-binary-search-tree](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0100-same-tree) |
 | [0110-balanced-binary-tree](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0110-balanced-binary-tree) |
+| [0112-path-sum](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0199-binary-tree-right-side-view) |
@@ -534,6 +536,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0110-balanced-binary-tree](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0110-balanced-binary-tree) |
+| [0112-path-sum](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0199-binary-tree-right-side-view) |
@@ -551,6 +554,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0102-binary-tree-level-order-traversal) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0107-binary-tree-level-order-traversal-ii) |
+| [0112-path-sum](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0226-invert-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/abhijeet-gupta0708/LeetCodes/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
